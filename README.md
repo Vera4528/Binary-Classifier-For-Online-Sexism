@@ -1,0 +1,1 @@
+This project is based on SemEval 2023 - Task 10 - Explainable Detection of Online Sexism (EDOS). More information can be found at https://codalab.lisn.upsaclay.fr/competitions/7124#learn_the_details-overview.
